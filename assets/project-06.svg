@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="118" viewBox="0 0 840 118">
+<defs>
+  <pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse">
+    <path d="M20 0H0V20" fill="none" stroke="#13233b" stroke-width="1"/>
+  </pattern>
+  <style>
+    text{font-family:'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace;}
+    .ink{fill:#e6edf7;} .dim{fill:#7f93b0;} .acc{fill:#5fd0ff;} .warm{fill:#ffb454;}
+    
+  </style>
+</defs>
+<rect width="840" height="118" rx="10" fill="#0a1424"/>
+<rect width="840" height="118" rx="10" fill="url(#g)" opacity=".55"/>
+<path d="M10 24V10H24" fill="none" stroke="#5fd0ff" stroke-width="1.5"/><path d="M816 10H830V24" fill="none" stroke="#5fd0ff" stroke-width="1.5"/><path d="M10 94V108H24" fill="none" stroke="#5fd0ff" stroke-width="1.5"/><path d="M816 108H830V94" fill="none" stroke="#5fd0ff" stroke-width="1.5"/>
+
+<text x="40" y="38" font-size="15" font-weight="700" class="ink"><tspan class="acc">06 /</tspan> UML USE-CASE TOOLS</text>
+<text x="800" y="38" font-size="10" letter-spacing="1.5" text-anchor="end" class="dim">REPO ↗</text>
+<text x="40" y="62" font-size="12" class="ink">Translators from a custom use-case DSL to PlantUML, written in three paradigms,</text>
+<text x="40" y="80" font-size="12" class="ink">with an interactive CLI.</text>
+<text x="40" y="102" font-size="10.5" letter-spacing="1" class="acc">PYTHON · HASKELL · PROLOG · PLANTUML</text>
+</svg>
