@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="470" viewBox="0 0 840 470">
+<defs>
+  <pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse">
+    <path d="M20 0H0V20" fill="none" stroke="#13233b" stroke-width="1"/>
+  </pattern>
+  <style>
+    text{font-family:'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace;}
+    .ink{fill:#e6edf7;} .dim{fill:#7f93b0;} .acc{fill:#5fd0ff;} .warm{fill:#ffb454;}
+    @keyframes d{to{stroke-dashoffset:-24}} .flow{stroke-dasharray:4 4;animation:d 1.6s linear infinite;}
+  </style>
+</defs>
+<rect width="840" height="470" rx="10" fill="#0a1424"/>
+<rect width="840" height="470" rx="10" fill="url(#g)" opacity=".55"/>
+<path d="M10 24V10H24" fill="none" stroke="#5fd0ff" stroke-width="1.5"/><path d="M816 10H830V24" fill="none" stroke="#5fd0ff" stroke-width="1.5"/><path d="M10 446V460H24" fill="none" stroke="#5fd0ff" stroke-width="1.5"/><path d="M816 460H830V446" fill="none" stroke="#5fd0ff" stroke-width="1.5"/>
+
+<text x="40" y="48" font-size="34" font-weight="700" class="acc">02</text>
+<text x="100" y="42" font-size="13" letter-spacing="2" class="ink">S Y S T E M · M A P</text>
+<line x1="310" y1="38" x2="640" y2="38" stroke="#2a4466"/>
+<text x="800" y="42" font-size="11" text-anchor="end" class="dim">~/02-system</text>
+<line x1="420" y1="240" x2="150" y2="95" stroke="#ffb454" stroke-opacity=".55" stroke-width="1" class="flow"/><line x1="420" y1="240" x2="150" y2="175" stroke="#ffb454" stroke-opacity=".55" stroke-width="1" class="flow"/><line x1="420" y1="240" x2="690" y2="95" stroke="#5fd0ff" stroke-opacity=".55" stroke-width="1" class="flow"/><line x1="420" y1="240" x2="690" y2="175" stroke="#5fd0ff" stroke-opacity=".55" stroke-width="1" class="flow"/><line x1="420" y1="240" x2="690" y2="300" stroke="#5fd0ff" stroke-opacity=".55" stroke-width="1" class="flow"/><line x1="420" y1="240" x2="690" y2="380" stroke="#5fd0ff" stroke-opacity=".55" stroke-width="1" class="flow"/><line x1="420" y1="240" x2="150" y2="300" stroke="#5fd0ff" stroke-opacity=".55" stroke-width="1" class="flow"/><line x1="420" y1="240" x2="150" y2="380" stroke="#5fd0ff" stroke-opacity=".55" stroke-width="1" class="flow"/><line x1="420" y1="240" x2="420" y2="400" stroke="#5fd0ff" stroke-opacity=".55" stroke-width="1" class="flow"/><text x="150" y="62" font-size="10" letter-spacing="2" text-anchor="middle" class="warm">WORK</text><text x="690" y="62" font-size="10" letter-spacing="2" text-anchor="middle" class="dim">MOBILE</text><text x="690" y="267" font-size="10" letter-spacing="2" text-anchor="middle" class="dim">AI / ML</text><text x="150" y="267" font-size="10" letter-spacing="2" text-anchor="middle" class="dim">SYSTEMS</text><text x="420" y="445" font-size="10" letter-spacing="2" text-anchor="middle" class="dim">SECURITY</text><g>
+<rect x="75.0" y="75" width="150" height="40" rx="3" fill="#0a1424" stroke="#ffb454" stroke-opacity=".8"/>
+<text x="150" y="92" font-size="12" font-weight="700" text-anchor="middle" class="ink">ops platform</text>
+<text x="150" y="107" font-size="9.5" text-anchor="middle" class="dim">supabase · work</text>
+</g><g>
+<rect x="75.0" y="155" width="150" height="40" rx="3" fill="#0a1424" stroke="#ffb454" stroke-opacity=".8"/>
+<text x="150" y="172" font-size="12" font-weight="700" text-anchor="middle" class="ink">call routing</text>
+<text x="150" y="187" font-size="9.5" text-anchor="middle" class="dim">telephony · work</text>
+</g><g>
+<rect x="615.0" y="75" width="150" height="40" rx="3" fill="#0a1424" stroke="#5fd0ff" stroke-opacity=".8"/>
+<text x="690" y="92" font-size="12" font-weight="700" text-anchor="middle" class="ink">careconnect</text>
+<text x="690" y="107" font-size="9.5" text-anchor="middle" class="dim">flutter · firebase</text>
+</g><g>
+<rect x="615.0" y="155" width="150" height="40" rx="3" fill="#0a1424" stroke="#5fd0ff" stroke-opacity=".8"/>
+<text x="690" y="172" font-size="12" font-weight="700" text-anchor="middle" class="ink">careconnect-and.</text>
+<text x="690" y="187" font-size="9.5" text-anchor="middle" class="dim">kotlin · compose</text>
+</g><g>
+<rect x="615.0" y="280" width="150" height="40" rx="3" fill="#0a1424" stroke="#5fd0ff" stroke-opacity=".8"/>
+<text x="690" y="297" font-size="12" font-weight="700" text-anchor="middle" class="ink">xray classifier</text>
+<text x="690" y="312" font-size="9.5" text-anchor="middle" class="dim">pytorch · mobilenetv2</text>
+</g><g>
+<rect x="615.0" y="360" width="150" height="40" rx="3" fill="#0a1424" stroke="#5fd0ff" stroke-opacity=".8"/>
+<text x="690" y="377" font-size="12" font-weight="700" text-anchor="middle" class="ink">ai research</text>
+<text x="690" y="392" font-size="9.5" text-anchor="middle" class="dim">intern · infonet</text>
+</g><g>
+<rect x="75.0" y="280" width="150" height="40" rx="3" fill="#0a1424" stroke="#5fd0ff" stroke-opacity=".8"/>
+<text x="150" y="297" font-size="12" font-weight="700" text-anchor="middle" class="ink">nbody sim</text>
+<text x="150" y="312" font-size="9.5" text-anchor="middle" class="dim">c · pthreads</text>
+</g><g>
+<rect x="75.0" y="360" width="150" height="40" rx="3" fill="#0a1424" stroke="#5fd0ff" stroke-opacity=".8"/>
+<text x="150" y="377" font-size="12" font-weight="700" text-anchor="middle" class="ink">uml tools</text>
+<text x="150" y="392" font-size="9.5" text-anchor="middle" class="dim">haskell · prolog · dsl</text>
+</g><g>
+<rect x="345.0" y="380" width="150" height="40" rx="3" fill="#0a1424" stroke="#5fd0ff" stroke-opacity=".8"/>
+<text x="420" y="397" font-size="12" font-weight="700" text-anchor="middle" class="ink">nis2-cyberops</text>
+<text x="420" y="412" font-size="9.5" text-anchor="middle" class="dim">siem · pentest · dfir</text>
+</g>
+<rect x="340" y="216" width="160" height="48" rx="3" fill="#0a1424" stroke="#e6edf7" stroke-width="1.5"/>
+<circle cx="358" cy="232" r="3" fill="#ffb454"><animate attributeName="opacity" values="1;.2;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="420" y="237" font-size="14" font-weight="700" text-anchor="middle" class="ink">FJM.SYS</text>
+<text x="420" y="253" font-size="9.5" text-anchor="middle" class="dim">one-person build pipeline</text>
+<text x="800" y="448" font-size="10" text-anchor="end" class="dim">FIG. 01 — amber = day job · cyan = projects &amp; research</text>
+</svg>
