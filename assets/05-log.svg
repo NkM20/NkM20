@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="250" viewBox="0 0 840 250">
+<defs>
+  <pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse">
+    <path d="M20 0H0V20" fill="none" stroke="#13233b" stroke-width="1"/>
+  </pattern>
+  <style>
+    text{font-family:'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace;}
+    .ink{fill:#e6edf7;} .dim{fill:#7f93b0;} .acc{fill:#5fd0ff;} .warm{fill:#ffb454;}
+    
+  </style>
+</defs>
+<rect width="840" height="250" rx="10" fill="#0a1424"/>
+<rect width="840" height="250" rx="10" fill="url(#g)" opacity=".55"/>
+<path d="M10 24V10H24" fill="none" stroke="#5fd0ff" stroke-width="1.5"/><path d="M816 10H830V24" fill="none" stroke="#5fd0ff" stroke-width="1.5"/><path d="M10 226V240H24" fill="none" stroke="#5fd0ff" stroke-width="1.5"/><path d="M816 240H830V226" fill="none" stroke="#5fd0ff" stroke-width="1.5"/>
+
+<text x="40" y="48" font-size="34" font-weight="700" class="acc">05</text>
+<text x="100" y="42" font-size="13" letter-spacing="2" class="ink">C H A N G E L O G</text>
+<line x1="290" y1="38" x2="640" y2="38" stroke="#2a4466"/>
+<text x="800" y="42" font-size="11" text-anchor="end" class="dim">~/05-log</text><line x1="66" y1="88" x2="66" y2="212" stroke="#2a4466"/><circle cx="66" cy="92" r="4" fill="#0a1424" stroke="#ffb454" stroke-width="1.5"/><text x="90" y="96" font-size="11" letter-spacing="2" class="warm">NOW</text><text x="150" y="96" font-size="13" class="ink">Software Developer</text><text x="780" y="96" font-size="12" text-anchor="end" class="dim">Cristina Araújo Facility Services</text><circle cx="66" cy="122" r="4" fill="#0a1424" stroke="#ffb454" stroke-width="1.5"/><text x="90" y="126" font-size="11" letter-spacing="2" class="warm">NOW</text><text x="150" y="126" font-size="13" class="ink">MSc Informatics</text><text x="780" y="126" font-size="12" text-anchor="end" class="dim">Instituto Politécnico de Bragança</text><circle cx="66" cy="152" r="4" fill="#0a1424" stroke="#7f93b0" stroke-width="1.5"/><text x="90" y="156" font-size="11" letter-spacing="2" class="dim">PREV</text><text x="150" y="156" font-size="13" class="ink">AI Research Intern · 5 months</text><text x="780" y="156" font-size="12" text-anchor="end" class="dim">Infonet</text><circle cx="66" cy="182" r="4" fill="#0a1424" stroke="#7f93b0" stroke-width="1.5"/><text x="90" y="186" font-size="11" letter-spacing="2" class="dim">PREV</text><text x="150" y="186" font-size="13" class="ink">BSc Computer Engineering</text><circle cx="66" cy="212" r="4" fill="#0a1424" stroke="#7f93b0" stroke-width="1.5"/><text x="90" y="216" font-size="11" letter-spacing="2" class="dim">+</text><text x="150" y="216" font-size="13" class="ink">Member, Ordem dos Engenheiros</text>
+</svg>
