@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300">
+<defs>
+  <pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse">
+    <path d="M20 0H0V20" fill="none" stroke="#13233b" stroke-width="1"/>
+  </pattern>
+  <style>
+    text{font-family:'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace;}
+    .ink{fill:#e6edf7;} .dim{fill:#7f93b0;} .acc{fill:#5fd0ff;} .warm{fill:#ffb454;}
+    @keyframes b{0%,49%{opacity:1}50%,100%{opacity:0}} .acc tspan, tspan.acc{animation:b 1.1s steps(1) infinite;}
+  </style>
+</defs>
+<rect width="840" height="300" rx="10" fill="#0a1424"/>
+<rect width="840" height="300" rx="10" fill="url(#g)" opacity=".55"/>
+<path d="M10 24V10H24" fill="none" stroke="#5fd0ff" stroke-width="1.5"/><path d="M816 10H830V24" fill="none" stroke="#5fd0ff" stroke-width="1.5"/><path d="M10 276V290H24" fill="none" stroke="#5fd0ff" stroke-width="1.5"/><path d="M816 290H830V276" fill="none" stroke="#5fd0ff" stroke-width="1.5"/>
+
+<text x="40" y="44" font-size="11" letter-spacing="2" class="dim">FJM / PROFILE — REV. 2026.11</text>
+<text x="800" y="44" font-size="11" letter-spacing="2" text-anchor="end" class="dim">VIANA DO CASTELO, PT — 41.69°N</text>
+<line x1="40" y1="56" x2="800" y2="56" stroke="#2a4466"/>
+
+<text x="40" y="130" font-size="52" font-weight="700" class="ink">Fernando Marques<tspan class="acc">_</tspan></text>
+<text x="42" y="164" font-size="15" class="acc">Software Developer — backend · web · mobile</text>
+
+<text x="42" y="200" font-size="12" class="dim">focus  ›  <tspan class="ink">internal tools that teams actually use</tspan>  ·  <tspan class="ink">clean data models</tspan>  ·  <tspan class="ink">shipping solo</tspan></text>
+<text x="42" y="220" font-size="12" class="dim">status ›  <tspan class="warm">building for real users</tspan>  ·  open to talk backend, Supabase, Linux, security</text>
+
+<line x1="40" y1="246" x2="800" y2="246" stroke="#2a4466"/>
+<text x="40" y="270" font-size="11" letter-spacing="1.5" class="dim">SUPABASE &amp; POSTGRES</text>
+<text x="300" y="270" font-size="11" letter-spacing="1.5" class="dim">FULL-STACK WEB</text>
+<text x="500" y="270" font-size="11" letter-spacing="1.5" class="dim">FLUTTER / ANDROID</text>
+<text x="800" y="270" font-size="11" letter-spacing="1.5" text-anchor="end" class="dim">IPB — MSC</text>
+
+</svg>
