@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="70" viewBox="0 0 840 70">
+<defs>
+  <pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse">
+    <path d="M20 0H0V20" fill="none" stroke="#13233b" stroke-width="1"/>
+  </pattern>
+  <style>
+    text{font-family:'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace;}
+    .ink{fill:#e6edf7;} .dim{fill:#7f93b0;} .acc{fill:#5fd0ff;} .warm{fill:#ffb454;}
+    
+  </style>
+</defs>
+<rect width="840" height="70" rx="10" fill="#0a1424"/>
+<rect width="840" height="70" rx="10" fill="url(#g)" opacity=".55"/>
+<path d="M10 24V10H24" fill="none" stroke="#5fd0ff" stroke-width="1.5"/><path d="M816 10H830V24" fill="none" stroke="#5fd0ff" stroke-width="1.5"/><path d="M10 46V60H24" fill="none" stroke="#5fd0ff" stroke-width="1.5"/><path d="M816 60H830V46" fill="none" stroke="#5fd0ff" stroke-width="1.5"/>
+
+<text x="40" y="50" font-size="34" font-weight="700" class="acc">03</text>
+<text x="100" y="44" font-size="13" letter-spacing="2" class="ink">P R O J E C T S</text>
+<line x1="270" y1="40" x2="640" y2="40" stroke="#2a4466"/>
+<text x="800" y="44" font-size="11" text-anchor="end" class="dim">~/03-projects</text>
+</svg>
