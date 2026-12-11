@@ -12,7 +12,7 @@
 
 <img src="assets/03-projects.svg" width="100%" alt="03 projects"/>
 
-<img src="assets/project-01.svg" width="100%" alt="Ops Management Platform (private)"/>
+
 <a href="https://github.com/NkM20/CareConnect-Flutter"><img src="assets/project-02.svg" width="100%" alt="CareConnect"/></a>
 <a href="https://github.com/NkM20/COVID-XRay-Classifier"><img src="assets/project-03.svg" width="100%" alt="COVID X-Ray Classifier"/></a>
 <a href="https://github.com/NkM20/NIS2-CyberOps"><img src="assets/project-04.svg" width="100%" alt="NIS2 CyberOps"/></a>
