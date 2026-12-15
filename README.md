@@ -35,18 +35,28 @@ I like building software that is simple, reliable and genuinely useful to the pe
 ## 🧰 Tech stack
 
 **Languages**<br/>
-<img src="https://skillicons.dev/icons?i=ts,js,py,java,kotlin,dart,c&perline=12" alt="TypeScript, JavaScript, Python, Java, Kotlin, Dart, C" /><br/>
-<sub>plus SQL</sub>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,py,java,kotlin,dart,c&perline=12&theme=light" />
+  <img src="https://skillicons.dev/icons?i=ts,js,py,java,kotlin,dart,c&perline=12&theme=dark" alt="TypeScript, JavaScript, Python, Java, Kotlin, Dart, C" />
+</picture>
 
 **Frontend & mobile**<br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,flutter&perline=12" alt="React, Next.js, Flutter" /><br/>
-<sub>plus React Native and Jetpack Compose</sub>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,flutter,androidstudio&perline=12&theme=light" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,flutter,androidstudio&perline=12&theme=dark" alt="React and React Native, Next.js, Flutter, Android (Jetpack Compose)" />
+</picture>
 
 **Backend, data & AI**<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,supabase,firebase,postgres,mysql,mongodb,pytorch&perline=12" alt="Node.js, Express, FastAPI, Supabase, Firebase, PostgreSQL, MySQL, MongoDB, PyTorch" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,fastapi,supabase,firebase,postgres,mysql,mongodb,pytorch&perline=12&theme=light" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,supabase,firebase,postgres,mysql,mongodb,pytorch&perline=12&theme=dark" alt="Node.js, Express, FastAPI, Supabase, Firebase, PostgreSQL, MySQL, MongoDB, PyTorch" />
+</picture>
 
 **DevOps & tools**<br/>
-<img src="https://skillicons.dev/icons?i=docker,aws,linux,arch,git,githubactions,figma&perline=12" alt="Docker, AWS, Linux, Arch Linux, Git, GitHub Actions, Figma" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker,aws,linux,arch,git,githubactions,figma&perline=12&theme=light" />
+  <img src="https://skillicons.dev/icons?i=docker,aws,linux,arch,git,githubactions,figma&perline=12&theme=dark" alt="Docker, AWS, Linux, Arch Linux, Git, GitHub Actions, Figma" />
+</picture>
 
 ## 📊 GitHub activity
 
