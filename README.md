@@ -1,11 +1,11 @@
 <div align="center">
 
 <a href="https://www.fjmarques.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&duration=3500&pause=900&color=2F81F7&center=true&vCenter=true&width=640&height=50&lines=Hi%2C+I'm+Fernando+Marques+%F0%9F%91%8B;Full-stack+developer+%C2%B7+web+%C2%B7+mobile+%C2%B7+backend;I+build+internal+tools+teams+actually+use" alt="Hi, I'm Fernando Marques. Full-stack developer: web, mobile, backend. I build internal tools teams actually use." />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&duration=3500&pause=900&color=2F81F7&center=true&vCenter=true&width=640&height=50&lines=Hi%2C+I'm+Fernando+Marques+%F0%9F%91%8B;Full-stack+developer+%C2%B7+web+%C2%B7+mobile+%C2%B7+backend;Building+tools+that+make+people's+work+easier" alt="Hi, I'm Fernando Marques. Full-stack developer: web, mobile, backend. Building tools that make people's work easier." />
 </a>
 
 Full-stack developer based in Portugal.<br/>
-I build complete products on my own, from the database and API to the web and mobile apps people use every day.
+I like building software that is simple, reliable and genuinely useful to the people who use it.
 
 <a href="https://www.fjmarques.com"><img src="https://img.shields.io/badge/Portfolio-fjmarques.com-2F81F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/fjfmarques/"><img src="https://img.shields.io/badge/LinkedIn-fjfmarques-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -101,7 +101,7 @@ I build complete products on my own, from the database and API to the web and mo
 
 <div align="center">
 
-Building something and need a developer who can own it end to end?<br/>
-Let's talk on **[LinkedIn](https://www.linkedin.com/in/fjfmarques/)** or see more at **[fjmarques.com](https://www.fjmarques.com)**.
+Always happy to talk about code, projects or ideas.<br/>
+Find me on **[LinkedIn](https://www.linkedin.com/in/fjfmarques/)** or see more at **[fjmarques.com](https://www.fjmarques.com)**.
 
 </div>
