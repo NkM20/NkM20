@@ -17,7 +17,6 @@ I like building software that is simple, reliable and genuinely useful to the pe
 
 ## 🚀 Right now
 
-- Building an **internal operations platform** on Supabase: clients, staff, time-off and clock-in.
 - Open source: **[organize-email](https://github.com/NkM20/organize-email)**. Clean up a messy Gmail inbox with Claude, for free, without deleting a single email.
 - Studying for an **MSc in Informatics** at the Polytechnic Institute of Bragança.
 - Next: **AWS Solutions Architect – Associate** (SAA-C03).
