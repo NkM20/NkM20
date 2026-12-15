@@ -42,11 +42,8 @@ I like building software that is simple, reliable and genuinely useful to the pe
 <img src="https://skillicons.dev/icons?i=react,nextjs,flutter&perline=12" alt="React, Next.js, Flutter" /><br/>
 <sub>plus React Native and Jetpack Compose</sub>
 
-**Backend & data**<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,supabase,firebase,postgres,mysql,mongodb&perline=12" alt="Node.js, Express, FastAPI, Supabase, Firebase, PostgreSQL, MySQL, MongoDB" />
-
-**AI**<br/>
-<img src="https://skillicons.dev/icons?i=pytorch&perline=12" alt="PyTorch" />
+**Backend, data & AI**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,supabase,firebase,postgres,mysql,mongodb,pytorch&perline=12" alt="Node.js, Express, FastAPI, Supabase, Firebase, PostgreSQL, MySQL, MongoDB, PyTorch" />
 
 **DevOps & tools**<br/>
 <img src="https://skillicons.dev/icons?i=docker,aws,linux,arch,git,githubactions,figma&perline=12" alt="Docker, AWS, Linux, Arch Linux, Git, GitHub Actions, Figma" />
