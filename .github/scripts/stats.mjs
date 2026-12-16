@@ -1,0 +1,50 @@
+// Builds dist/stats.svg from the GitHub GraphQL API.
+// Uses STATS_TOKEN (read-only token of the profile owner) so private work is counted.
+// Only totals are written: no repository names, no code.
+import { mkdirSync, writeFileSync } from 'node:fs';
+
+const token = process.env.STATS_TOKEN;
+if (!token) throw new Error('STATS_TOKEN is not set');
+
+const query = `{
+  viewer {
+    pullRequests { totalCount }
+    contributionsCollection { contributionCalendar { totalContributions } }
+    repositoriesContributedTo(includeUserRepositories: true, contributionTypes: [COMMIT, PULL_REQUEST]) { totalCount }
+    repositories(ownerAffiliations: OWNER, isFork: false) { totalCount }
+  }
+}`;
+
+const res = await fetch('https://api.github.com/graphql', {
+  method: 'POST',
+  headers: { Authorization: `bearer ${token}`, 'Content-Type': 'application/json', 'User-Agent': 'profile-stats' },
+  body: JSON.stringify({ query }),
+});
+const json = await res.json();
+if (!res.ok || json.errors) throw new Error(JSON.stringify(json.errors || json));
+const v = json.data.viewer;
+
+const rows = [
+  ['Pull requests', v.pullRequests.totalCount],
+  ['Contributions (last year)', v.contributionsCollection.contributionCalendar.totalContributions],
+  ['Repositories contributed to', v.repositoriesContributedTo.totalCount],
+  ['Own repositories', v.repositories.totalCount],
+];
+
+const n = (x) => x.toLocaleString('en-US');
+const height = 50 + rows.length * 28;
+const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="360" height="${height}" viewBox="0 0 360 ${height}" role="img" aria-label="GitHub stats">
+  <style>
+    .t { font: 600 18px 'Segoe UI', Ubuntu, sans-serif; fill: #2F81F7; }
+    .l { font: 600 14px 'Segoe UI', Ubuntu, sans-serif; fill: #8B949E; }
+    .v { font: 700 14px 'Segoe UI', Ubuntu, sans-serif; fill: #8B949E; }
+  </style>
+  <text x="20" y="32" class="t">GitHub stats</text>
+${rows.map(([label, value], i) => `  <text x="20" y="${66 + i * 28}" class="l">${label}</text>
+  <text x="340" y="${66 + i * 28}" class="v" text-anchor="end">${n(value)}</text>`).join('\n')}
+</svg>
+`;
+
+mkdirSync('dist', { recursive: true });
+writeFileSync('dist/stats.svg', svg);
+console.log(rows.map(([l, v]) => `${l}: ${v}`).join('\n'));

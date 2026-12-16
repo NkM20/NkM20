@@ -61,6 +61,7 @@ I like building software that is simple, reliable and genuinely useful to the pe
 
 <div align="center">
 
+<img height="165" src="https://raw.githubusercontent.com/NkM20/NkM20/output/stats.svg" alt="GitHub stats" />
 
 <img src="https://streak-stats.demolab.com?user=NkM20&hide_border=true&background=00000000&ring=2F81F7&fire=2F81F7&currStreakLabel=2F81F7&sideLabels=8B949E&currStreakNum=8B949E&sideNums=8B949E&dates=8B949E&stroke=8B949E33" alt="GitHub streak" />
 
