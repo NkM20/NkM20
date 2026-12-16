@@ -6,6 +6,8 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 const token = process.env.STATS_TOKEN;
 if (!token) throw new Error('STATS_TOKEN is not set');
 const SHOW = Infinity;
+// Repositories that are mostly third-party code (a full WordPress install).
+const EXCLUDE = new Set(['CIEB3-Website']);
 
 const totals = new Map();
 let cursor = null;
@@ -14,7 +16,7 @@ do {
     viewer {
       repositories(first: 100, after: $cursor, ownerAffiliations: OWNER, isFork: false) {
         pageInfo { hasNextPage endCursor }
-        nodes { languages(first: 20) { edges { size node { name color } } } }
+        nodes { name languages(first: 20) { edges { size node { name color } } } }
       }
     }
   }`;
@@ -27,6 +29,7 @@ do {
   if (!res.ok || json.errors) throw new Error(JSON.stringify(json.errors || json));
   const page = json.data.viewer.repositories;
   for (const repo of page.nodes) {
+    if (EXCLUDE.has(repo.name)) continue;
     for (const { size, node } of repo.languages.edges) {
       const t = totals.get(node.name) || { size: 0, color: node.color || '#8B949E' };
       t.size += size;
