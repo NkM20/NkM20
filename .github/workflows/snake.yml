@@ -17,6 +17,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Generate the stats card (counts private work too)
+        if: env.STATS_TOKEN != ''
+        run: node .github/scripts/stats.mjs
+
       - name: Generate the snake
         uses: Platane/snk@v3
         with:
@@ -24,10 +28,6 @@ jobs:
           outputs: |
             dist/snake.svg
             dist/snake-dark.svg?palette=github-dark
-
-      - name: Generate the stats card (counts private work too)
-        if: env.STATS_TOKEN != ''
-        run: node .github/scripts/stats.mjs
 
       - name: Publish to the output branch
         uses: crazy-max/ghaction-github-pages@v4
