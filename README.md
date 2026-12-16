@@ -61,8 +61,6 @@ I like building software that is simple, reliable and genuinely useful to the pe
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=NkM20&show_icons=true&hide_border=true&bg_color=00000000&title_color=2F81F7&icon_color=2F81F7&text_color=8B949E&rank_icon=github&hide=stars,contribs" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NkM20&layout=compact&hide_border=true&bg_color=00000000&title_color=2F81F7&text_color=8B949E&langs_count=8" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=NkM20&hide_border=true&background=00000000&ring=2F81F7&fire=2F81F7&currStreakLabel=2F81F7&sideLabels=8B949E&currStreakNum=8B949E&sideNums=8B949E&dates=8B949E&stroke=8B949E33" alt="GitHub streak" />
 
