@@ -19,7 +19,9 @@ jobs:
 
       - name: Generate the stats card (counts private work too)
         if: env.STATS_TOKEN != ''
-        run: node .github/scripts/stats.mjs
+        run: |
+          node .github/scripts/stats.mjs
+          node .github/scripts/languages.mjs
 
       - name: Generate the snake
         uses: Platane/snk@v3
