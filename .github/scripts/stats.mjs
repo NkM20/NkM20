@@ -24,7 +24,16 @@ const json = await res.json();
 if (!res.ok || json.errors) throw new Error(JSON.stringify(json.errors || json));
 const v = json.data.viewer;
 
+// All commits authored by the owner, private repositories included (needs Contents: read).
+const login = process.env.GITHUB_REPOSITORY_OWNER || 'NkM20';
+const search = await fetch(`https://api.github.com/search/commits?q=author:${login}&per_page=1`, {
+  headers: { Authorization: `bearer ${token}`, Accept: 'application/vnd.github+json', 'User-Agent': 'profile-stats' },
+});
+const commits = (await search.json()).total_count;
+if (!search.ok || typeof commits !== 'number') throw new Error('Could not count commits');
+
 const rows = [
+  ['Commits', commits],
   ['Pull requests', v.pullRequests.totalCount],
   ['Contributions (last year)', v.contributionsCollection.contributionCalendar.totalContributions],
   ['Repositories contributed to', v.repositoriesContributedTo.totalCount],
