@@ -44,7 +44,8 @@ const langs = [...totals.entries()]
 const shown = langs.reduce((s, l) => s + l.pct, 0);
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
-const width = 360, barWidth = 320;
+const COLS = 3, COL_W = 150;
+const width = 40 + COLS * COL_W, barWidth = width - 40;
 let x = 20;
 const bar = langs.map((l) => {
   const w = (l.pct / shown) * barWidth;
@@ -53,11 +54,11 @@ const bar = langs.map((l) => {
   return rect;
 }).join('');
 const legend = langs.map((l, i) => {
-  const cx = 20 + (i % 2) * 170, cy = 82 + Math.floor(i / 2) * 24;
+  const cx = 20 + (i % COLS) * COL_W, cy = 82 + Math.floor(i / COLS) * 24;
   return `<circle cx="${cx + 5}" cy="${cy - 4}" r="5" fill="${l.color}"/>` +
     `<text x="${cx + 16}" y="${cy}" class="l">${esc(l.name)} ${l.pct < 0.1 ? "&lt;0.1" : l.pct.toFixed(1)}%</text>`;
 }).join('\n  ');
-const height = 82 + Math.ceil(langs.length / 2) * 24;
+const height = Math.max(250, 82 + Math.ceil(langs.length / COLS) * 24);
 
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="Most used languages">
   <style>

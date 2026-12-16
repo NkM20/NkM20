@@ -41,16 +41,17 @@ const rows = [
 ];
 
 const n = (x) => x.toLocaleString('en-US');
-const height = 50 + rows.length * 28;
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="360" height="${height}" viewBox="0 0 360 ${height}" role="img" aria-label="GitHub stats">
+const height = 250; // same height as the languages card
+const step = (height - 90) / (rows.length - 1);
+const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="300" height="${height}" viewBox="0 0 300 ${height}" role="img" aria-label="GitHub stats">
   <style>
     .t { font: 600 18px 'Segoe UI', Ubuntu, sans-serif; fill: #2F81F7; }
     .l { font: 600 14px 'Segoe UI', Ubuntu, sans-serif; fill: #8B949E; }
     .v { font: 700 14px 'Segoe UI', Ubuntu, sans-serif; fill: #8B949E; }
   </style>
   <text x="20" y="32" class="t">GitHub stats</text>
-${rows.map(([label, value], i) => `  <text x="20" y="${66 + i * 28}" class="l">${label}</text>
-  <text x="340" y="${66 + i * 28}" class="v" text-anchor="end">${n(value)}</text>`).join('\n')}
+${rows.map(([label, value], i) => `  <text x="20" y="${Math.round(72 + i * step)}" class="l">${label}</text>
+  <text x="280" y="${Math.round(72 + i * step)}" class="v" text-anchor="end">${n(value)}</text>`).join('\n')}
 </svg>
 `;
 
