@@ -31,6 +31,11 @@ jobs:
             dist/snake.svg
             dist/snake-dark.svg?palette=github-dark
 
+      - name: Make the snake and tech icons follow light/dark mode
+        run: |
+          sudo chown -R "$(id -u)" dist
+          node .github/scripts/themes.mjs
+
       - name: Publish to the output branch
         uses: crazy-max/ghaction-github-pages@v5
         with:
