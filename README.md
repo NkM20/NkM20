@@ -36,40 +36,40 @@ I like building software that is simple, reliable and genuinely useful to the pe
 **Languages**<br/>
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,py,java,kotlin,dart,c&perline=12&theme=light" />
-  <img src="https://skillicons.dev/icons?i=ts,js,py,java,kotlin,dart,c&perline=12&theme=dark" alt="TypeScript, JavaScript, Python, Java, Kotlin, Dart, C" />
+  <a href="#-tech-stack"><img src="https://skillicons.dev/icons?i=ts,js,py,java,kotlin,dart,c&perline=12&theme=dark" alt="TypeScript, JavaScript, Python, Java, Kotlin, Dart, C" /></a>
 </picture>
 
 **Frontend & mobile**<br/>
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,flutter,androidstudio&perline=12&theme=light" />
-  <img src="https://skillicons.dev/icons?i=react,nextjs,flutter,androidstudio&perline=12&theme=dark" alt="React and React Native, Next.js, Flutter, Android (Jetpack Compose)" />
+  <a href="#-tech-stack"><img src="https://skillicons.dev/icons?i=react,nextjs,flutter,androidstudio&perline=12&theme=dark" alt="React and React Native, Next.js, Flutter, Android (Jetpack Compose)" /></a>
 </picture>
 
 **Backend, data & AI**<br/>
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,fastapi,supabase,firebase,postgres,mysql,mongodb,pytorch&perline=12&theme=light" />
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,supabase,firebase,postgres,mysql,mongodb,pytorch&perline=12&theme=dark" alt="Node.js, Express, FastAPI, Supabase, Firebase, PostgreSQL, MySQL, MongoDB, PyTorch" />
+  <a href="#-tech-stack"><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,supabase,firebase,postgres,mysql,mongodb,pytorch&perline=12&theme=dark" alt="Node.js, Express, FastAPI, Supabase, Firebase, PostgreSQL, MySQL, MongoDB, PyTorch" /></a>
 </picture>
 
 **DevOps & tools**<br/>
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker,aws,linux,arch,git,githubactions,figma&perline=12&theme=light" />
-  <img src="https://skillicons.dev/icons?i=docker,aws,linux,arch,git,githubactions,figma&perline=12&theme=dark" alt="Docker, AWS, Linux, Arch Linux, Git, GitHub Actions, Figma" />
+  <a href="#-tech-stack"><img src="https://skillicons.dev/icons?i=docker,aws,linux,arch,git,githubactions,figma&perline=12&theme=dark" alt="Docker, AWS, Linux, Arch Linux, Git, GitHub Actions, Figma" /></a>
 </picture>
 
 ## 📊 GitHub activity
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/NkM20/NkM20/output/stats.svg" alt="GitHub stats" />
-<img src="https://raw.githubusercontent.com/NkM20/NkM20/output/languages.svg" alt="Most used languages" />
+<a href="#-github-activity"><img src="https://raw.githubusercontent.com/NkM20/NkM20/output/stats.svg" alt="GitHub stats" /></a>
+<a href="#-github-activity"><img src="https://raw.githubusercontent.com/NkM20/NkM20/output/languages.svg" alt="Most used languages" /></a>
 
-<img src="https://streak-stats.demolab.com?user=NkM20&hide_border=true&background=00000000&ring=2F81F7&fire=2F81F7&currStreakLabel=2F81F7&sideLabels=8B949E&currStreakNum=8B949E&sideNums=8B949E&dates=8B949E&stroke=8B949E33" alt="GitHub streak" />
+<a href="#-github-activity"><img src="https://streak-stats.demolab.com?user=NkM20&hide_border=true&background=00000000&ring=2F81F7&fire=2F81F7&currStreakLabel=2F81F7&sideLabels=8B949E&currStreakNum=8B949E&sideNums=8B949E&dates=8B949E&stroke=8B949E33" alt="GitHub streak" /></a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NkM20/NkM20/output/snake-dark.svg?v=2" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NkM20/NkM20/output/snake.svg?v=2" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/NkM20/NkM20/output/snake.svg?v=2" />
+  <a href="#-github-activity"><img alt="Contribution snake" src="https://raw.githubusercontent.com/NkM20/NkM20/output/snake.svg?v=2" /></a>
 </picture>
 
 </div>
