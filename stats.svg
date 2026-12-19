@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="250" viewBox="0 0 300 250" role="img" aria-label="GitHub stats">
+  <style>
+    .t { font: 600 18px 'Segoe UI', Ubuntu, sans-serif; fill: #2F81F7; }
+    .l { font: 600 14px 'Segoe UI', Ubuntu, sans-serif; fill: #8B949E; }
+    .v { font: 700 14px 'Segoe UI', Ubuntu, sans-serif; fill: #8B949E; }
+  </style>
+  <text x="20" y="32" class="t">GitHub stats</text>
+  <text x="20" y="72" class="l">Commits</text>
+  <text x="280" y="72" class="v" text-anchor="end">986</text>
+  <text x="20" y="112" class="l">Pull requests</text>
+  <text x="280" y="112" class="v" text-anchor="end">282</text>
+  <text x="20" y="152" class="l">Contributions (last year)</text>
+  <text x="280" y="152" class="v" text-anchor="end">1,158</text>
+  <text x="20" y="192" class="l">Repositories contributed to</text>
+  <text x="280" y="192" class="v" text-anchor="end">12</text>
+  <text x="20" y="232" class="l">Own repositories</text>
+  <text x="280" y="232" class="v" text-anchor="end">30</text>
+</svg>
